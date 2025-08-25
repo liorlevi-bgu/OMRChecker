@@ -12,3 +12,11 @@ outputs/*
 # !inputs/OMR_Files/
 # !inputs/*.json
 # !inputs/omr_marker.jpg
+
+# Excel integration temporary files
+**/demo_students*
+**/sample_students*
+**/test_students*
+**/*_with_names.xlsx
+**/student_database.csv
+**/vba_test.xlsx
